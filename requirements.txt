@@ -1,0 +1,9 @@
+pandas
+numpy
+scikit-learn
+nltk
+contractions
+gensim
+transformers
+torch
+tqdm

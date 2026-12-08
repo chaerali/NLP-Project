@@ -63,3 +63,12 @@ The report links this increase to the growth of rap music, whose production incr
 The adjusted-view analysis found that misogynistic songs had fewer average views than non-misogynistic songs. This suggests that the public did not necessarily find misogynistic content more appealing or entertaining.
 
 The main limitation is contextual classification error. False positives can occur when a particular word triggers the model regardless of intent or context. False negatives can occur when misogyny is implicit. The Italian model also faced dialect and standard-language issues, and the tweet training context differs from song lyrics. The report concludes that the English analysis is valuable despite these limitations and recommends manual song labeling and larger fine-tuning datasets for future work.
+
+## Running Locally
+
+1. Install dependencies: `python -m pip install -r requirements.txt`
+2. Download the two Hugging Face models: `python download_models.py`
+3. Verify intermediate datasets: `python verify_inputs.py`
+4. Start with `notebooks/pre_processing.ipynb`, then run `topic_modeling.ipynb`, `model.ipynb`, and `charts.ipynb` as needed.
+
+The original Kaggle/Genius corpus and several intermediate CSV files are not committed. The model notebook will now stop with a clear file-not-found message if `English_top_2000.csv` or `Canzoni_Italiane_2000.csv` is missing. Restore those source files or regenerate them with the preprocessing notebook.
