@@ -1,5 +1,19 @@
 # Unveiling Misogyny in Music Over Time
 
+**Has misogyny in Italian and English song lyrics grown since 1960, and does the public reward it?**
+
+*NLP group project (Group 8), MSc Data Science & Business Analytics, Università Bocconi.*  
+*Team: Ali Chaer, Claudio Leonelli, Sofia Maselli, Alfredo Mauri, Sviatoslav Mohyletskyi.*
+
+## At a glance
+
+- **Data:** about 3 million Italian and English songs (1960–2022) from a 5-million-text Genius corpus on Kaggle. We sampled the top 2,000 songs per year for each language, plus 500 random English songs per year from the top quartile by views.
+- **Models:** the `MilaNLProc/bert-base-uncased-ear-misogyny` classifier and its Italian counterpart, benchmarked against our own fine-tune on the AMI tweet dataset. We added zero-shot classification of the *type* of misogyny (objectification, violence, discrimination, harassment, stereotyping) and topic modelling by decade.
+- **Findings:**
+  - The share of songs classified as misogynistic **rose sharply in recent years**, peaking above **8% of a year's output** in both languages.
+  - The rise tracks the **growth of rap**.
+  - Misogynistic songs drew **fewer** views on average once views were adjusted for release year.
+
 ## 1. Project Introduction and Aim
 
 This project explores the presence and evolution of misogyny in song lyrics across different genres and time periods. The analysis focuses on Italian and English music and aims to identify prevalence, patterns, types of misogyny, and changes over time.
